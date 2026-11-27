@@ -1,0 +1,43 @@
+# NAME: Gemini & Antigravity
+# 说明: 仅维护此文件；push 到 GitHub 后 Actions 会自动同步生成 rules/clash/gemini.yaml（供 Clash / OpenClash / Stash 通用）
+# 注意: 仅放纯 DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD / IP-CIDR 规则；逻辑组合规则（如 AND）请单独留在各客户端主配置中
+
+# Core API (Antigravity & Gemini Desktop)
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,sandbox.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,signaler-pa.googleapis.com
+DOMAIN,notifications-pa.googleapis.com
+
+# Auth / Telemetry / Storage / Update / Assets
+DOMAIN,play.googleapis.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,www.googleapis.com
+DOMAIN,storage.googleapis.com
+DOMAIN,update.googleapis.com
+DOMAIN,fonts.googleapis.com
+DOMAIN,jnn-pa.googleapis.com
+
+# Antigravity Auto-Updater (Cloud Run)
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+
+# Google / Antigravity / Code Assist Domains & CDN
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt3.com
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,codeassist.google
+
+# Official Gemini API / AI Studio / DeepMind
+DOMAIN,ai.google.dev
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,generativeai.google

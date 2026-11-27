@@ -1,0 +1,33 @@
+# AUTO-GENERATED FROM rules/surge/gemini.list — DO NOT EDIT MANUALLY
+# TOTAL: 30
+payload:
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+  - DOMAIN,cloudcode-pa.googleapis.com
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,sandbox.googleapis.com
+  - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,signaler-pa.googleapis.com
+  - DOMAIN,notifications-pa.googleapis.com
+  - DOMAIN,play.googleapis.com
+  - DOMAIN,oauth2.googleapis.com
+  - DOMAIN,www.googleapis.com
+  - DOMAIN,storage.googleapis.com
+  - DOMAIN,update.googleapis.com
+  - DOMAIN,fonts.googleapis.com
+  - DOMAIN,jnn-pa.googleapis.com
+  - DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+  - DOMAIN-SUFFIX,google.com
+  - DOMAIN-SUFFIX,googleusercontent.com
+  - DOMAIN-SUFFIX,gstatic.com
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,gvt3.com
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,codeassist.google
+  - DOMAIN,ai.google.dev
+  - DOMAIN,generativelanguage.googleapis.com
+  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  - DOMAIN-SUFFIX,deepmind.com
+  - DOMAIN-SUFFIX,deepmind.google
+  - DOMAIN-SUFFIX,generativeai.google
